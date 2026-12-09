@@ -1,0 +1,24 @@
+{
+  "name": "juice-shop-playwright",
+  "version": "1.0.0",
+  "description": "Learning Playwright on OWASP Juice Shop",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BlazejSzczurekk/juice-shop-playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/BlazejSzczurekk/juice-shop-playwright/issues"
+  },
+  "homepage": "https://github.com/BlazejSzczurekk/juice-shop-playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10"
+  }
+}
