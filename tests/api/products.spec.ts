@@ -39,6 +39,17 @@ test.describe('Products & Inventory API', () => {
         expect(hasItem).toBe(true);
     })
 
+    test('should return empty list for non-existent product', async ({request}) =>{
+        const response = await request.get('/rest/products/search',{
+            params: {q: 'This Product does not exist'},
+        });
+        expect(response.status()).toBe(200);
+
+        const body: ProductsResponse = await response.json();
+        expect(body.status).toBe('success');
+        expect(body.data).toHaveLength(0);
+    })
+
     test('should return inventory quantities with valid structure', async ({request}) => {
         const response = await request.get('/api/Quantitys');
         expect(response.status()).toBe(200);
@@ -50,4 +61,5 @@ test.describe('Products & Inventory API', () => {
         expect(typeof firstItem.ProductId).toBe('number');
         expect(typeof firstItem.quantity).toBe('number');
     })
+
 })
