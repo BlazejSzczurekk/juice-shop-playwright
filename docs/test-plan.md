@@ -1,4 +1,4 @@
-# Test Plan — OWASP Juice Shop (Auth, Search & Cart Modules)
+# Test Plan - OWASP Juice Shop (Auth, Search & Cart Modules)
 
 **Version:** 1.0  
 **Author:** Błażej Szczurek 
@@ -11,8 +11,8 @@ Verify the correctness of core business flows in the OWASP Juice Shop applicatio
 
 ### In Scope
 * **REST API (Automated Tests):**
-  * User authentication (`POST /rest/user/login`) — valid and invalid credentials, JWT token validation.
-  * Product search (`GET /rest/products/search`) — valid queries, empty results.
+  * User authentication (`POST /rest/user/login`) - valid and invalid credentials, JWT token validation.
+  * Product search (`GET /rest/products/search`) - valid queries, empty results.
   * Inventory and product availability endpoints.
 * **UI / E2E (Automated & Manual Tests):**
   * User login and logout flows.
