@@ -1,6 +1,6 @@
 import { test, expect} from '@playwright/test'
-import { HomePage } from '../pages/HomePage'
-import { BasketPage } from '../pages/BasketPage'
+import { HomePage } from '../../pages/HomePage'
+import { BasketPage } from '../../pages/BasketPage'
 
 test.describe("Shopping basket", () => {
     let homePage: HomePage;
