@@ -33,7 +33,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | TC-SRCH-01 | Search with matching keyword (API) | API | Products exist in catalog | Send `GET /rest/products/search?q=apple juice` | HTTP `200 OK`; `data` array contains products matching query | Automated (CI) |
 | TC-SRCH-02 | Search with non-matching keyword (API) | API |  | Send `GET /rest/products/search?q=This Product does not exist` | HTTP `200 OK`; `data` array is empty (`[]`) | Automated (CI) |
-| TC-SRCH-03 | Search with special characters (API) | API | - | Send `GET /rest/products/search?q='` or special chars | Graceful handling without exposing internal SQL/server errors | Planned |
+| TC-SRCH-03 | Search with special characters / SQL wildcard (API) | API | Products exist in catalog | Send `GET /rest/products/search?q=%25` (and compare with `q=%27`) | Special characters are treated literally; API returns `[]` or only matching items without acting as a SQL wildcard | Manual - Failed ([BUG-01](./bug-reports.md)) |
 | TC-SRCH-04 | Search products via UI search bar | E2E | User on main page | Type product name into search bar and press `Enter` | Product grid filters to display matching items only | Automated (CI), Covered in TC-CART-01 |
 | TC-SRCH-05 | No results state in UI | Manual | User on main page | Search for non-existing item string | Empty state message ("No results found") is displayed cleanly | Manual |
 
